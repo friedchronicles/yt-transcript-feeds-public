@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:53:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:39:56 +0000</lastBuildDate>
     <item>
       <title>Oxide and Friends 10/5/2026 -- Working on Wicked Problems</title>
       <link>https://www.youtube.com/watch?v=iQ8vzL20cC0</link>
@@ -58,6 +58,16 @@ Notes: https://github.com/oxidecomputer/oxide-and-friends/blob/master/2026_11_09
       <content:encoded><![CDATA[<p><em>No transcript available for this video.</em></p>]]></content:encoded>
       <guid isPermaLink="false">https://www.youtube.com/watch?v=ZqX69TzsTEA</guid>
       <pubDate>Thu, 19 Nov 2026 17:16:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oxide and Friends 11/30/2026 -- People Who Are Serious About Packets Should Make Their Own NICs</title>
+      <link>https://www.youtube.com/watch?v=cE_EFvZ23EI</link>
+      <description>Alan Kay's famous quip that "people who are serious about software should make their own hardware" embodies Oxide's disposition toward system design; now that disposition has led us to develop our own FPGA-based NIC. Oxide engineers Ry Goodfellow and Katie Lim joined Bryan and Adam to talk about why (and how!) we're building our own NIC.
+
+Notes: https://github.com/oxidecomputer/oxide-and-friends/blob/master/2026_11_30.md</description>
+      <content:encoded><![CDATA[<p><em>No transcript available for this video.</em></p>]]></content:encoded>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=cE_EFvZ23EI</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:28 +0000</pubDate>
     </item>
   </channel>
 </rss>
