@@ -8,17 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:41:25 +0000</lastBuildDate>
-    <item>
-      <title>Oxide and Friends 10/5/2026 -- Working on Wicked Problems</title>
-      <link>https://www.youtube.com/watch?v=iQ8vzL20cC0</link>
-      <description>Wicked problems defy simple solutions. Even as we describe the problem, we may be presupposing particular solutions and narrowing scope. Our greatest, most persistent societal problems fit this model. Wicked problems may not be solvable, but progress can be made. Noah Harlan joins us to describe his technical entrepreneurship battling wicked problems.
-
-Notes: https://github.com/oxidecomputer/oxide-and-friends/blob/master/2026_10_05.md</description>
-      <content:encoded><![CDATA[<p><em>No transcript available for this video.</em></p>]]></content:encoded>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=iQ8vzL20cC0</guid>
-      <pubDate>Thu, 15 Oct 2026 19:24:22 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 20:57:21 +0000</lastBuildDate>
     <item>
       <title>Oxide and Friends 10/12/2026 -- Oxide's $445m Series D</title>
       <link>https://www.youtube.com/watch?v=hhTO8d0R3to</link>
