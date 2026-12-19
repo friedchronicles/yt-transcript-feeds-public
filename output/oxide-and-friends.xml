@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:30:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:59:18 +0000</lastBuildDate>
     <item>
       <title>Oxide and Friends 10/19/2026 -- Dead Printers Tell No Tales</title>
       <link>https://www.youtube.com/watch?v=XloIUctqfGc</link>
@@ -48,6 +48,16 @@ Notes: https://github.com/oxidecomputer/oxide-and-friends/blob/master/2026_11_30
       <content:encoded><![CDATA[<p><em>No transcript available for this video.</em></p>]]></content:encoded>
       <guid isPermaLink="false">https://www.youtube.com/watch?v=cE_EFvZ23EI</guid>
       <pubDate>Wed, 02 Dec 2026 15:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oxide and Friends 12/14/2026 -- Worldwide Oxide</title>
+      <link>https://www.youtube.com/watch?v=GLUV4OyHPyU</link>
+      <description>At Oxide, we've been shipping racks (hundreds of them!) in the United States, but what does it take to ship it internationally? Long before it boards a plane, there are many steps to make sure a product complies with all the requirements for the destination country. Members of the Oxide operations team joined Bryan and Adam to talk about just what it takes to ship the Oxide Cloud Computer around the world.
+
+Notes: https://github.com/oxidecomputer/oxide-and-friends/blob/master/2026_12_14.md</description>
+      <content:encoded><![CDATA[<p><em>No transcript available for this video.</em></p>]]></content:encoded>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=GLUV4OyHPyU</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
